@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  # --- PostgreSQL ---
+  db-postgres:
+    image: postgres:15-alpine
+    container_name: brandagent-postgres
+    restart: always
+    environment:
+      POSTGRES_DB: datacollector
+      POSTGRES_USER: brandagent_user
+      POSTGRES_PASSWORD: brandagent_password
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
