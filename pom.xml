@@ -8,7 +8,7 @@
         <version>3.2.5</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
-    <groupId>com.mcaldez.brandagent.collector</groupId>
+    <groupId>com.mcaldez.datacollector</groupId>
     <artifactId>DataCollector</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>DataCollector</name>
